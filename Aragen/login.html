@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ARAGEN Login</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-image: 
+    radial-gradient(circle at top right, white 0%, white 300px, transparent 600px),
+    linear-gradient(to right, 
+      #033882 0%, 
+      #033882 20%, 
+      #2D5FA6 30%,   /* Intermediate blend color */
+      #DC402B 50%, 
+      #DC402B 100%);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+
+    .logo {
+       position: absolute;
+  top: 25px;
+  right: 40px;
+  width: 230px; /* Increased size */
+  height: auto;
+    }
+
+/* Container */
+.aura-typewriter {
+  position: absolute;
+  top: 10%;  /* moved slightly upward */
+  left: 60px;
+  font-family: 'Aero', sans-serif;
+  color: #ffffff;
+}
+
+/* Each line */
+.aura-line {
+  display: flex;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 6px;  /* tighter spacing */
+}
+
+/* First letter (fixed, bold, big) */
+.aura-line {
+  display: flex;
+  align-items: flex-end;  /* Align bottom of elements */
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.aura-letter {
+  font-size: 3.8rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-right: 8px;
+  min-width: 40px;
+  line-height: 1;
+}
+
+.typewriter {
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 4px solid rgba(255,255,255,0.75); /* Increased to match text height */
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #DC402B;
+  display: inline-block;
+  width: 0;
+  opacity: 0;
+  line-height: 1;
+  padding-bottom: 4px; /* Pushes text down slightly */
+}
+
+
+/* Animations for each line */
+.word1 {
+  animation: typewriter 1.5s steps(10) 0.2s forwards,
+             blinkingCursor 0.5s steps(10) 6 forwards;
+}
+.word2 {
+  animation: typewriter 1.5s steps(12) 2s forwards,
+             blinkingCursor 0.5s steps(10) 6 2s forwards;
+}
+.word3 {
+  animation: typewriter 1.5s steps(12) 4s forwards,
+             blinkingCursor 0.5s steps(10) 6 4s forwards;
+}
+.word4 {
+  animation: typewriter 1.2s steps(8) 6s forwards,
+             blinkingCursor 0.5s steps(10) 6 6s forwards;
+}
+
+/* Keyframes */
+@keyframes typewriter {
+  from { width: 0; opacity: 1; }
+  to { width: 100%; opacity: 1; }
+}
+
+@keyframes blinkingCursor {
+  0% { border-right-color: rgba(255,255,255,0.75); }
+  100% { border-right-color: transparent; }
+}
+
+
+  
+
+   .login-box {
+  width: 350px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.9); /* Slight transparency */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  backdrop-filter: blur(5px); /* Optional: soft blur for a glass-like effect */
+}
+
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-weight: 600;
+      color: #2e267d;
+    }
+
+    .btn-primary {
+      background-color: #ff6c00;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background-color: #ff4500;
+    }
+
+    .footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.4); /* semi-transparent dark background */
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  font-family: 'Segoe UI', sans-serif;
+  backdrop-filter: blur(5px); /* subtle blur for glass effect */
+}
+  </style>
+</head>
+<body>
+
+  <!-- Logo (upload and update src later) -->
+  <img src="logo.png" alt="ARAGEN Logo" class="logo" />
+
+<div class="aura-typewriter">
+  <div class="aura-line line1">
+    <span class="aura-letter">A</span><span class="typewriter word1">mbitious</span>
+  </div>
+  <div class="aura-line line2">
+    <span class="aura-letter">U</span><span class="typewriter word2">nderstated</span>
+  </div>
+  <div class="aura-line line3">
+    <span class="aura-letter">R</span><span class="typewriter word3">esilient</span>
+  </div>
+  <div class="aura-line line4">
+    <span class="aura-letter">A</span><span class="typewriter word4">gile</span>
+  </div>
+</div>
+
+
+
+
+  <!-- Login Form -->
+<div class="login-box">
+  <h2>Login</h2>
+  
+  <div class="mb-3">
+    <label for="email" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="email" placeholder="Enter email">
+  </div>
+  
+  <div class="mb-3">
+    <label for="password" class="form-label">Password</label>
+    <input type="password" class="form-control" id="password" placeholder="Password">
+  </div>
+  
+  <div class="mb-3 d-flex justify-content-between align-items-center">
+    <div class="form-check">
+      <input type="checkbox" class="form-check-input" id="rememberMe">
+      <label class="form-check-label" for="rememberMe">Remember me</label>
+    </div>
+  </div>
+
+  <!-- Make the Login button act like a link -->
+  <a href="home.html" class="btn btn-primary w-100 text-center">Login</a>
+</div>
+
+
+  <footer class="footer">
+  Copyright © 2025 The Hackett Group. All rights reserved.
+</footer>
+
+</body>
+</html>
